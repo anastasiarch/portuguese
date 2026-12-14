@@ -8,7 +8,7 @@ export default function Verbs() {
   const [coreOnly, setCoreOnly] = useState(false)
   const list = useMemo(() => {
     const n = norm(q)
-    return (coreOnly ? CORE : VERBS).filter(v => !n || norm(v.pt).includes(n) || v.en.includes(n)).slice(0, 200)
+    return (coreOnly ? CORE : VERBS).filter(v => !n || norm(v.pt).includes(n) || v.en.includes(n))
   }, [q, coreOnly])
   return (
     <>
@@ -22,7 +22,6 @@ export default function Verbs() {
           <li key={v.pt}><Link to={`/verbs/${encodeURIComponent(v.pt)}`}><b>{v.pt}</b></Link> <span className="muted">{v.en}</span></li>
         ))}
       </ul>
-      {list.length === 200 && <p className="muted">Showing the first 200. Refine the search.</p>}
     </>
   )
 }
