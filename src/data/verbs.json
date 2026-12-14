@@ -1,0 +1,4987 @@
+[
+{
+"pt": "abalar",
+"en": "to shake",
+"group": "ar"
+},
+{
+"pt": "abanar",
+"en": "to fan",
+"group": "ar"
+},
+{
+"pt": "abandonar",
+"en": "to abandon",
+"group": "ar"
+},
+{
+"pt": "abater",
+"en": "to shoot down",
+"group": "er"
+},
+{
+"pt": "abordar",
+"en": "to approach",
+"group": "ar"
+},
+{
+"pt": "aborrecer",
+"en": "to annoy",
+"group": "er"
+},
+{
+"pt": "abranger",
+"en": "to include",
+"group": "er"
+},
+{
+"pt": "abraçar",
+"en": "to hug",
+"group": "ar"
+},
+{
+"pt": "abrigar",
+"en": "to shelter",
+"group": "ar"
+},
+{
+"pt": "abrir",
+"en": "to open",
+"group": "ir"
+},
+{
+"pt": "absorver",
+"en": "to absorb",
+"group": "er"
+},
+{
+"pt": "acabar",
+"en": "to finish",
+"group": "ar"
+},
+{
+"pt": "acalmar",
+"en": "to calm down",
+"group": "ar"
+},
+{
+"pt": "acarretar",
+"en": "to entail",
+"group": "ar"
+},
+{
+"pt": "accionar",
+"en": "to trigger",
+"group": "ar"
+},
+{
+"pt": "aceitar",
+"en": "to accept",
+"group": "ar"
+},
+{
+"pt": "acelerar",
+"en": "to speed up",
+"group": "ar"
+},
+{
+"pt": "acenar",
+"en": "to wave",
+"group": "ar"
+},
+{
+"pt": "acender",
+"en": "to light up",
+"group": "er"
+},
+{
+"pt": "acentuar",
+"en": "to accentuate",
+"group": "ar"
+},
+{
+"pt": "acertar",
+"en": "to hit",
+"group": "ar"
+},
+{
+"pt": "achar",
+"en": "to think",
+"group": "ar"
+},
+{
+"pt": "acolher",
+"en": "to welcome",
+"group": "er"
+},
+{
+"pt": "acompanhar",
+"en": "to accompany",
+"group": "ar"
+},
+{
+"pt": "aconselhar",
+"en": "to advise",
+"group": "ar"
+},
+{
+"pt": "acontecer",
+"en": "to happen",
+"group": "er"
+},
+{
+"pt": "acordar",
+"en": "to wake up",
+"group": "ar"
+},
+{
+"pt": "acreditar",
+"en": "to believe",
+"group": "ar"
+},
+{
+"pt": "acrescentar",
+"en": "to add",
+"group": "ar"
+},
+{
+"pt": "actualizar",
+"en": "to update",
+"group": "ar"
+},
+{
+"pt": "actuar",
+"en": "to act",
+"group": "ar"
+},
+{
+"pt": "acudir",
+"en": "to help",
+"group": "ir"
+},
+{
+"pt": "acumular",
+"en": "to accumulate",
+"group": "ar"
+},
+{
+"pt": "acusar",
+"en": "to accuse",
+"group": "ar"
+},
+{
+"pt": "adaptar",
+"en": "to adapt",
+"group": "ar"
+},
+{
+"pt": "aderir",
+"en": "to join",
+"group": "ir"
+},
+{
+"pt": "adiantar",
+"en": "to advance",
+"group": "ar"
+},
+{
+"pt": "adiar",
+"en": "to postpone",
+"group": "ar"
+},
+{
+"pt": "adivinhar",
+"en": "to guess",
+"group": "ar"
+},
+{
+"pt": "administrar",
+"en": "to manage",
+"group": "ar"
+},
+{
+"pt": "admirar",
+"en": "to admire",
+"group": "ar"
+},
+{
+"pt": "admitir",
+"en": "to admit",
+"group": "ir"
+},
+{
+"pt": "adoptar",
+"en": "to adopt",
+"group": "ar"
+},
+{
+"pt": "adorar",
+"en": "to worship",
+"group": "ar"
+},
+{
+"pt": "adormecer",
+"en": "to fall sleep",
+"group": "er"
+},
+{
+"pt": "adquirir",
+"en": "to purchase",
+"group": "ir"
+},
+{
+"pt": "advertir",
+"en": "to warn",
+"group": "ir"
+},
+{
+"pt": "afastar",
+"en": "to move away",
+"group": "ar"
+},
+{
+"pt": "afectar",
+"en": "to affect",
+"group": "ar"
+},
+{
+"pt": "afirmar",
+"en": "to claim",
+"group": "ar"
+},
+{
+"pt": "afogar",
+"en": "to swamp",
+"group": "ar"
+},
+{
+"pt": "afundar",
+"en": "to sink",
+"group": "ar"
+},
+{
+"pt": "agarrar",
+"en": "to grab",
+"group": "ar"
+},
+{
+"pt": "agir",
+"en": "to act",
+"group": "ir"
+},
+{
+"pt": "agitar",
+"en": "to shake",
+"group": "ar"
+},
+{
+"pt": "agradar",
+"en": "to please",
+"group": "ar"
+},
+{
+"pt": "agradecer",
+"en": "to thank",
+"group": "er"
+},
+{
+"pt": "agravar",
+"en": "to aggravate",
+"group": "ar"
+},
+{
+"pt": "agredir",
+"en": "to assault",
+"group": "ir"
+},
+{
+"pt": "agrupar",
+"en": "to agroup",
+"group": "ar"
+},
+{
+"pt": "aguardar",
+"en": "to wait",
+"group": "ar"
+},
+{
+"pt": "aguentar",
+"en": "to hold on",
+"group": "ar"
+},
+{
+"pt": "ajudar",
+"en": "to help",
+"group": "ar"
+},
+{
+"pt": "ajustar",
+"en": "to adjust",
+"group": "ar"
+},
+{
+"pt": "alargar",
+"en": "to extend",
+"group": "ar"
+},
+{
+"pt": "alastrar",
+"en": "to sprawl",
+"group": "ar"
+},
+{
+"pt": "alcançar",
+"en": "to reach",
+"group": "ar"
+},
+{
+"pt": "alegar",
+"en": "to claim",
+"group": "ar"
+},
+{
+"pt": "alertar",
+"en": "to alert",
+"group": "ar"
+},
+{
+"pt": "alimentar",
+"en": "to feed",
+"group": "ar"
+},
+{
+"pt": "aliviar",
+"en": "to relieve",
+"group": "ar"
+},
+{
+"pt": "almoçar",
+"en": "to have lunch",
+"group": "ar"
+},
+{
+"pt": "alongar",
+"en": "to stretches",
+"group": "ar"
+},
+{
+"pt": "alterar",
+"en": "to alter",
+"group": "ar"
+},
+{
+"pt": "alugar",
+"en": "to hire",
+"group": "ar"
+},
+{
+"pt": "amanhecer",
+"en": "to dawn",
+"group": "er"
+},
+{
+"pt": "amar",
+"en": "to love",
+"group": "ar"
+},
+{
+"pt": "ameaçar",
+"en": "to threaten",
+"group": "ar"
+},
+{
+"pt": "ampliar",
+"en": "to enlarge",
+"group": "ar"
+},
+{
+"pt": "analisar",
+"en": "to analyze",
+"group": "ar"
+},
+{
+"pt": "andar",
+"en": "to walk",
+"group": "ar"
+},
+{
+"pt": "animar",
+"en": "to animate",
+"group": "ar"
+},
+{
+"pt": "anteceder",
+"en": "to precede",
+"group": "er"
+},
+{
+"pt": "antecipar",
+"en": "to anticipate",
+"group": "ar"
+},
+{
+"pt": "anular",
+"en": "to cancel",
+"group": "ar"
+},
+{
+"pt": "anunciar",
+"en": "to announce",
+"group": "ar"
+},
+{
+"pt": "apagar",
+"en": "to switch off",
+"group": "ar"
+},
+{
+"pt": "apaixonar",
+"en": "to fall in love",
+"group": "ar"
+},
+{
+"pt": "apanhar",
+"en": "to take",
+"group": "ar"
+},
+{
+"pt": "aparecer",
+"en": "to appear",
+"group": "er"
+},
+{
+"pt": "apelar",
+"en": "to appeal",
+"group": "ar"
+},
+{
+"pt": "apertar",
+"en": "to tighten",
+"group": "ar"
+},
+{
+"pt": "apetecer",
+"en": "to feel like",
+"group": "er"
+},
+{
+"pt": "aplicar",
+"en": "to apply",
+"group": "ar"
+},
+{
+"pt": "apoiar",
+"en": "to support",
+"group": "ar"
+},
+{
+"pt": "apontar",
+"en": "to point",
+"group": "ar"
+},
+{
+"pt": "apostar",
+"en": "to bet",
+"group": "ar"
+},
+{
+"pt": "apreciar",
+"en": "to appreciate",
+"group": "ar"
+},
+{
+"pt": "aprender",
+"en": "to learn",
+"group": "er"
+},
+{
+"pt": "apresentar",
+"en": "to present",
+"group": "ar"
+},
+{
+"pt": "apressar",
+"en": "to rush",
+"group": "ar"
+},
+{
+"pt": "aprofundar",
+"en": "to deepen",
+"group": "ar"
+},
+{
+"pt": "aprovar",
+"en": "to approve",
+"group": "ar"
+},
+{
+"pt": "aproveitar",
+"en": "to enjoy",
+"group": "ar"
+},
+{
+"pt": "aproximar",
+"en": "to approach",
+"group": "ar"
+},
+{
+"pt": "apurar",
+"en": "to investigate",
+"group": "ar"
+},
+{
+"pt": "aquecer",
+"en": "to warm",
+"group": "er"
+},
+{
+"pt": "arder",
+"en": "to burn",
+"group": "er"
+},
+{
+"pt": "argumentar",
+"en": "to argue",
+"group": "ar"
+},
+{
+"pt": "armar",
+"en": "to arm",
+"group": "ar"
+},
+{
+"pt": "armazenar",
+"en": "to store",
+"group": "ar"
+},
+{
+"pt": "arrancar",
+"en": "to rip out",
+"group": "ar"
+},
+{
+"pt": "arranjar",
+"en": "to arrange",
+"group": "ar"
+},
+{
+"pt": "arrastar",
+"en": "to drag",
+"group": "ar"
+},
+{
+"pt": "arrecadar",
+"en": "to collect",
+"group": "ar"
+},
+{
+"pt": "arrepender",
+"en": "to repent",
+"group": "er"
+},
+{
+"pt": "arriscar",
+"en": "to risk",
+"group": "ar"
+},
+{
+"pt": "arrumar",
+"en": "to arrange",
+"group": "ar"
+},
+{
+"pt": "articular",
+"en": "to articulate",
+"group": "ar"
+},
+{
+"pt": "ascender",
+"en": "to ascend",
+"group": "er"
+},
+{
+"pt": "assegurar",
+"en": "to secure",
+"group": "ar"
+},
+{
+"pt": "assemelhar",
+"en": "to resemble",
+"group": "ar"
+},
+{
+"pt": "assentar",
+"en": "to settle",
+"group": "ar"
+},
+{
+"pt": "assinalar",
+"en": "to tick",
+"group": "ar"
+},
+{
+"pt": "assinar",
+"en": "to sign",
+"group": "ar"
+},
+{
+"pt": "assistir",
+"en": "to attend",
+"group": "ir"
+},
+{
+"pt": "associar",
+"en": "to connect",
+"group": "ar"
+},
+{
+"pt": "assumir",
+"en": "to assume",
+"group": "ir"
+},
+{
+"pt": "assustar",
+"en": "to scare",
+"group": "ar"
+},
+{
+"pt": "atacar",
+"en": "to attack",
+"group": "ar"
+},
+{
+"pt": "atar",
+"en": "to tie",
+"group": "ar"
+},
+{
+"pt": "atender",
+"en": "to meet",
+"group": "er"
+},
+{
+"pt": "atingir",
+"en": "to achieve",
+"group": "ir"
+},
+{
+"pt": "atirar",
+"en": "to shoot",
+"group": "ar"
+},
+{
+"pt": "atrair",
+"en": "to attract",
+"group": "ir"
+},
+{
+"pt": "atrapalhar",
+"en": "to disturb",
+"group": "ar"
+},
+{
+"pt": "atrasar",
+"en": "to delay",
+"group": "ar"
+},
+{
+"pt": "atravessar",
+"en": "to pass through",
+"group": "ar"
+},
+{
+"pt": "atrever",
+"en": "to dare",
+"group": "er"
+},
+{
+"pt": "atribuir",
+"en": "to assign",
+"group": "ir"
+},
+{
+"pt": "aumentar",
+"en": "to increase",
+"group": "ar"
+},
+{
+"pt": "autorizar",
+"en": "to authorize",
+"group": "ar"
+},
+{
+"pt": "auxiliar",
+"en": "to assistant",
+"group": "ar"
+},
+{
+"pt": "avaliar",
+"en": "to assess",
+"group": "ar"
+},
+{
+"pt": "avançar",
+"en": "to advance",
+"group": "ar"
+},
+{
+"pt": "avisar",
+"en": "to warn",
+"group": "ar"
+},
+{
+"pt": "avistar",
+"en": "to catch sight of",
+"group": "ar"
+},
+{
+"pt": "baixar",
+"en": "to go down",
+"group": "ar"
+},
+{
+"pt": "balançar",
+"en": "to swing",
+"group": "ar"
+},
+{
+"pt": "balbuciar",
+"en": "to babble",
+"group": "ar"
+},
+{
+"pt": "banhar",
+"en": "to bathe",
+"group": "ar"
+},
+{
+"pt": "baptizar",
+"en": "to baptize",
+"group": "ar"
+},
+{
+"pt": "basear",
+"en": "to base",
+"group": "ar"
+},
+{
+"pt": "bastar",
+"en": "to suffice",
+"group": "ar"
+},
+{
+"pt": "bater",
+"en": "to knock",
+"group": "er"
+},
+{
+"pt": "beber",
+"en": "to drink",
+"group": "er"
+},
+{
+"pt": "beijar",
+"en": "to kiss",
+"group": "ar"
+},
+{
+"pt": "beneficiar",
+"en": "to benefit",
+"group": "ar"
+},
+{
+"pt": "berrar",
+"en": "to scream",
+"group": "ar"
+},
+{
+"pt": "botar",
+"en": "to put",
+"group": "ar"
+},
+{
+"pt": "bradar",
+"en": "to shout",
+"group": "ar"
+},
+{
+"pt": "brigar",
+"en": "to fight",
+"group": "ar"
+},
+{
+"pt": "brilhar",
+"en": "to shine",
+"group": "ar"
+},
+{
+"pt": "brincar",
+"en": "to play",
+"group": "ar"
+},
+{
+"pt": "buscar",
+"en": "to search",
+"group": "ar"
+},
+{
+"pt": "caber",
+"en": "to fit",
+"group": "er"
+},
+{
+"pt": "cair",
+"en": "to fall",
+"group": "ir"
+},
+{
+"pt": "calar",
+"en": "to shut up",
+"group": "ar"
+},
+{
+"pt": "calcular",
+"en": "to calculate",
+"group": "ar"
+},
+{
+"pt": "calhar",
+"en": "to handy",
+"group": "ar"
+},
+{
+"pt": "caminhar",
+"en": "to walk",
+"group": "ar"
+},
+{
+"pt": "cancelar",
+"en": "to cancel",
+"group": "ar"
+},
+{
+"pt": "candidatar",
+"en": "to apply",
+"group": "ar"
+},
+{
+"pt": "cansar",
+"en": "to tire",
+"group": "ar"
+},
+{
+"pt": "cantar",
+"en": "to sing",
+"group": "ar"
+},
+{
+"pt": "captar",
+"en": "to capture",
+"group": "ar"
+},
+{
+"pt": "capturar",
+"en": "to capture",
+"group": "ar"
+},
+{
+"pt": "caracterizar",
+"en": "to characterize",
+"group": "ar"
+},
+{
+"pt": "carregar",
+"en": "to load",
+"group": "ar"
+},
+{
+"pt": "casar",
+"en": "to marry",
+"group": "ar"
+},
+{
+"pt": "cascar",
+"en": "to bark",
+"group": "ar"
+},
+{
+"pt": "causar",
+"en": "to cause",
+"group": "ar"
+},
+{
+"pt": "caçar",
+"en": "to hunt",
+"group": "ar"
+},
+{
+"pt": "ceder",
+"en": "to give way",
+"group": "er"
+},
+{
+"pt": "celebrar",
+"en": "to celebrate",
+"group": "ar"
+},
+{
+"pt": "centrar",
+"en": "to center",
+"group": "ar"
+},
+{
+"pt": "cercar",
+"en": "to surround",
+"group": "ar"
+},
+{
+"pt": "cerrar",
+"en": "to close",
+"group": "ar"
+},
+{
+"pt": "cessar",
+"en": "to cease",
+"group": "ar"
+},
+{
+"pt": "chamar",
+"en": "to call",
+"group": "ar"
+},
+{
+"pt": "chefiar",
+"en": "to head",
+"group": "ar"
+},
+{
+"pt": "chegar",
+"en": "to arrive",
+"group": "ar"
+},
+{
+"pt": "cheirar",
+"en": "to smell",
+"group": "ar"
+},
+{
+"pt": "chocar",
+"en": "to hatch",
+"group": "ar"
+},
+{
+"pt": "chorar",
+"en": "to cry",
+"group": "ar"
+},
+{
+"pt": "chover",
+"en": "to rain",
+"group": "er"
+},
+{
+"pt": "circular",
+"en": "to circular",
+"group": "ar"
+},
+{
+"pt": "citar",
+"en": "to quote",
+"group": "ar"
+},
+{
+"pt": "clamar",
+"en": "to cry out",
+"group": "ar"
+},
+{
+"pt": "classificar",
+"en": "to rank",
+"group": "ar"
+},
+{
+"pt": "cobrar",
+"en": "to demand",
+"group": "ar"
+},
+{
+"pt": "cobrir",
+"en": "to cover",
+"group": "ir"
+},
+{
+"pt": "coincidir",
+"en": "to match",
+"group": "ir"
+},
+{
+"pt": "colaborar",
+"en": "to collaborate",
+"group": "ar"
+},
+{
+"pt": "colar",
+"en": "to paste",
+"group": "ar"
+},
+{
+"pt": "colher",
+"en": "to harvest",
+"group": "er"
+},
+{
+"pt": "colocar",
+"en": "to place",
+"group": "ar"
+},
+{
+"pt": "comandar",
+"en": "to command",
+"group": "ar"
+},
+{
+"pt": "combater",
+"en": "to fight",
+"group": "er"
+},
+{
+"pt": "combinar",
+"en": "to combine",
+"group": "ar"
+},
+{
+"pt": "comemorar",
+"en": "to celebrate",
+"group": "ar"
+},
+{
+"pt": "comentar",
+"en": "to comment",
+"group": "ar"
+},
+{
+"pt": "comer",
+"en": "to eat",
+"group": "er"
+},
+{
+"pt": "cometer",
+"en": "to commit",
+"group": "er"
+},
+{
+"pt": "começar",
+"en": "to start",
+"group": "ar"
+},
+{
+"pt": "comparar",
+"en": "to compare",
+"group": "ar"
+},
+{
+"pt": "comparecer",
+"en": "to attend",
+"group": "er"
+},
+{
+"pt": "compensar",
+"en": "to compensate",
+"group": "ar"
+},
+{
+"pt": "competir",
+"en": "to compete",
+"group": "ir"
+},
+{
+"pt": "completar",
+"en": "to complete",
+"group": "ar"
+},
+{
+"pt": "complicar",
+"en": "to complicate",
+"group": "ar"
+},
+{
+"pt": "compor",
+"en": "to compose",
+"group": "or"
+},
+{
+"pt": "comportar",
+"en": "to behave",
+"group": "ar"
+},
+{
+"pt": "comprar",
+"en": "to purchase",
+"group": "ar"
+},
+{
+"pt": "compreender",
+"en": "to understand",
+"group": "er"
+},
+{
+"pt": "comprometer",
+"en": "to compromise",
+"group": "er"
+},
+{
+"pt": "comprovar",
+"en": "to prove",
+"group": "ar"
+},
+{
+"pt": "comunicar",
+"en": "to communicate",
+"group": "ar"
+},
+{
+"pt": "conceber",
+"en": "to conceive",
+"group": "er"
+},
+{
+"pt": "conceder",
+"en": "to grant",
+"group": "er"
+},
+{
+"pt": "concentrar",
+"en": "to concentrate",
+"group": "ar"
+},
+{
+"pt": "concluir",
+"en": "to conclude",
+"group": "ir"
+},
+{
+"pt": "concordar",
+"en": "to agree",
+"group": "ar"
+},
+{
+"pt": "concorrer",
+"en": "to compete",
+"group": "er"
+},
+{
+"pt": "concretizar",
+"en": "to concretize",
+"group": "ar"
+},
+{
+"pt": "condenar",
+"en": "to condemn",
+"group": "ar"
+},
+{
+"pt": "conduzir",
+"en": "to drive",
+"group": "ir"
+},
+{
+"pt": "conferir",
+"en": "to check",
+"group": "ir"
+},
+{
+"pt": "confessar",
+"en": "to confess",
+"group": "ar"
+},
+{
+"pt": "confiar",
+"en": "to trust",
+"group": "ar"
+},
+{
+"pt": "confirmar",
+"en": "to confirm",
+"group": "ar"
+},
+{
+"pt": "conformar",
+"en": "to conform",
+"group": "ar"
+},
+{
+"pt": "confundir",
+"en": "to confuse",
+"group": "ir"
+},
+{
+"pt": "conhecer",
+"en": "to know",
+"group": "er"
+},
+{
+"pt": "conquistar",
+"en": "to conquer",
+"group": "ar"
+},
+{
+"pt": "consagrar",
+"en": "to consecrate",
+"group": "ar"
+},
+{
+"pt": "conseguir",
+"en": "to get",
+"group": "ir"
+},
+{
+"pt": "consentir",
+"en": "to consent",
+"group": "ir"
+},
+{
+"pt": "conservar",
+"en": "to conserve",
+"group": "ar"
+},
+{
+"pt": "considerar",
+"en": "to consider",
+"group": "ar"
+},
+{
+"pt": "consistir",
+"en": "to consist",
+"group": "ir"
+},
+{
+"pt": "consolidar",
+"en": "to consolidate",
+"group": "ar"
+},
+{
+"pt": "constar",
+"en": "to record",
+"group": "ar"
+},
+{
+"pt": "constatar",
+"en": "to verify",
+"group": "ar"
+},
+{
+"pt": "constituir",
+"en": "to constitute",
+"group": "ir"
+},
+{
+"pt": "construir",
+"en": "to ramp up",
+"group": "ir"
+},
+{
+"pt": "consultar",
+"en": "to consult",
+"group": "ar"
+},
+{
+"pt": "consumir",
+"en": "to consume",
+"group": "ir"
+},
+{
+"pt": "contactar",
+"en": "to contact",
+"group": "ar"
+},
+{
+"pt": "contar",
+"en": "to tell",
+"group": "ar"
+},
+{
+"pt": "contemplar",
+"en": "to contemplate",
+"group": "ar"
+},
+{
+"pt": "conter",
+"en": "to contain",
+"group": "er"
+},
+{
+"pt": "contestar",
+"en": "to contest",
+"group": "ar"
+},
+{
+"pt": "continuar",
+"en": "to continue",
+"group": "ar"
+},
+{
+"pt": "contrair",
+"en": "to contract",
+"group": "ir"
+},
+{
+"pt": "contrariar",
+"en": "to counteract",
+"group": "ar"
+},
+{
+"pt": "contratar",
+"en": "to hire",
+"group": "ar"
+},
+{
+"pt": "contribuir",
+"en": "to contribute",
+"group": "ir"
+},
+{
+"pt": "controlar",
+"en": "to control",
+"group": "ar"
+},
+{
+"pt": "convencer",
+"en": "to convince",
+"group": "er"
+},
+{
+"pt": "conversar",
+"en": "to talk",
+"group": "ar"
+},
+{
+"pt": "converter",
+"en": "to convert",
+"group": "er"
+},
+{
+"pt": "convidar",
+"en": "to invite",
+"group": "ar"
+},
+{
+"pt": "convir",
+"en": "to suit",
+"group": "ir"
+},
+{
+"pt": "conviver",
+"en": "to coexist",
+"group": "er"
+},
+{
+"pt": "convocar",
+"en": "to summon up",
+"group": "ar"
+},
+{
+"pt": "coordenar",
+"en": "to coordinate",
+"group": "ar"
+},
+{
+"pt": "copiar",
+"en": "to copy",
+"group": "ar"
+},
+{
+"pt": "correr",
+"en": "to run",
+"group": "er"
+},
+{
+"pt": "corresponder",
+"en": "to match",
+"group": "er"
+},
+{
+"pt": "corrigir",
+"en": "to correct",
+"group": "ir"
+},
+{
+"pt": "cortar",
+"en": "to cut",
+"group": "ar"
+},
+{
+"pt": "costumar",
+"en": "to get used to",
+"group": "ar"
+},
+{
+"pt": "coçar",
+"en": "to scratch",
+"group": "ar"
+},
+{
+"pt": "crer",
+"en": "to believe",
+"group": "er"
+},
+{
+"pt": "crescer",
+"en": "to grow",
+"group": "er"
+},
+{
+"pt": "criar",
+"en": "to create",
+"group": "ar"
+},
+{
+"pt": "criticar",
+"en": "to criticize",
+"group": "ar"
+},
+{
+"pt": "cruzar",
+"en": "to cross",
+"group": "ar"
+},
+{
+"pt": "cuidar",
+"en": "to care",
+"group": "ar"
+},
+{
+"pt": "culminar",
+"en": "to culminate",
+"group": "ar"
+},
+{
+"pt": "culpar",
+"en": "to blame",
+"group": "ar"
+},
+{
+"pt": "cultivar",
+"en": "to grow crops",
+"group": "ar"
+},
+{
+"pt": "cumprimentar",
+"en": "to greet",
+"group": "ar"
+},
+{
+"pt": "cumprir",
+"en": "to fulfill",
+"group": "ir"
+},
+{
+"pt": "curar",
+"en": "to heal",
+"group": "ar"
+},
+{
+"pt": "curvar",
+"en": "to bend over",
+"group": "ar"
+},
+{
+"pt": "custar",
+"en": "to cost",
+"group": "ar"
+},
+{
+"pt": "dançar",
+"en": "to dance",
+"group": "ar"
+},
+{
+"pt": "dar",
+"en": "to give",
+"group": "ar"
+},
+{
+"pt": "debater",
+"en": "to debate",
+"group": "er"
+},
+{
+"pt": "debruçar",
+"en": "to lean over",
+"group": "ar"
+},
+{
+"pt": "decidir",
+"en": "to decide",
+"group": "ir"
+},
+{
+"pt": "declarar",
+"en": "to declare",
+"group": "ar"
+},
+{
+"pt": "decorar",
+"en": "to decorate",
+"group": "ar"
+},
+{
+"pt": "decorrer",
+"en": "to elapse",
+"group": "er"
+},
+{
+"pt": "decretar",
+"en": "to enact",
+"group": "ar"
+},
+{
+"pt": "dedicar",
+"en": "to dedicate",
+"group": "ar"
+},
+{
+"pt": "defender",
+"en": "to defend",
+"group": "er"
+},
+{
+"pt": "definir",
+"en": "to define",
+"group": "ir"
+},
+{
+"pt": "defrontar",
+"en": "to face",
+"group": "ar"
+},
+{
+"pt": "deitar",
+"en": "to lie down",
+"group": "ar"
+},
+{
+"pt": "deixar",
+"en": "to leave",
+"group": "ar"
+},
+{
+"pt": "demitir",
+"en": "to dismiss",
+"group": "ir"
+},
+{
+"pt": "demonstrar",
+"en": "to demonstrate",
+"group": "ar"
+},
+{
+"pt": "demorar",
+"en": "to take time",
+"group": "ar"
+},
+{
+"pt": "denominar",
+"en": "to denominate",
+"group": "ar"
+},
+{
+"pt": "denunciar",
+"en": "to denounce",
+"group": "ar"
+},
+{
+"pt": "deparar",
+"en": "to came across",
+"group": "ar"
+},
+{
+"pt": "depender",
+"en": "to depend",
+"group": "er"
+},
+{
+"pt": "depor",
+"en": "to depose",
+"group": "or"
+},
+{
+"pt": "depositar",
+"en": "to deposit",
+"group": "ar"
+},
+{
+"pt": "derivar",
+"en": "to derive",
+"group": "ar"
+},
+{
+"pt": "derramar",
+"en": "to pour",
+"group": "ar"
+},
+{
+"pt": "derrotar",
+"en": "to defeat",
+"group": "ar"
+},
+{
+"pt": "derrubar",
+"en": "to tear down",
+"group": "ar"
+},
+{
+"pt": "desabafar",
+"en": "to blurt out",
+"group": "ar"
+},
+{
+"pt": "desafiar",
+"en": "to challenge",
+"group": "ar"
+},
+{
+"pt": "desaparecer",
+"en": "to vanish",
+"group": "er"
+},
+{
+"pt": "descansar",
+"en": "to rest",
+"group": "ar"
+},
+{
+"pt": "descartar",
+"en": "to discard",
+"group": "ar"
+},
+{
+"pt": "descer",
+"en": "to descend",
+"group": "er"
+},
+{
+"pt": "descobrir",
+"en": "to discover",
+"group": "ir"
+},
+{
+"pt": "desconfiar",
+"en": "to suspect",
+"group": "ar"
+},
+{
+"pt": "desconhecer",
+"en": "to unaware",
+"group": "er"
+},
+{
+"pt": "descrever",
+"en": "to describe",
+"group": "er"
+},
+{
+"pt": "desculpar",
+"en": "to apologize",
+"group": "ar"
+},
+{
+"pt": "desejar",
+"en": "to wish",
+"group": "ar"
+},
+{
+"pt": "desembarcar",
+"en": "to land",
+"group": "ar"
+},
+{
+"pt": "desempenhar",
+"en": "to perform",
+"group": "ar"
+},
+{
+"pt": "desencadear",
+"en": "to initiate",
+"group": "ar"
+},
+{
+"pt": "desenhar",
+"en": "to design",
+"group": "ar"
+},
+{
+"pt": "desenrolar",
+"en": "to unroll",
+"group": "ar"
+},
+{
+"pt": "desenvolver",
+"en": "to develop",
+"group": "er"
+},
+{
+"pt": "desfazer",
+"en": "to undo",
+"group": "er"
+},
+{
+"pt": "designar",
+"en": "to designate",
+"group": "ar"
+},
+{
+"pt": "desistir",
+"en": "to give up",
+"group": "ir"
+},
+{
+"pt": "desligar",
+"en": "to switch off",
+"group": "ar"
+},
+{
+"pt": "deslizar",
+"en": "to slide",
+"group": "ar"
+},
+{
+"pt": "deslocar",
+"en": "to move",
+"group": "ar"
+},
+{
+"pt": "desmentir",
+"en": "to disprove",
+"group": "ir"
+},
+{
+"pt": "despedir",
+"en": "to dismiss",
+"group": "ir"
+},
+{
+"pt": "despertar",
+"en": "to awakening",
+"group": "ar"
+},
+{
+"pt": "desprezar",
+"en": "to despise",
+"group": "ar"
+},
+{
+"pt": "destacar",
+"en": "to highlight",
+"group": "ar"
+},
+{
+"pt": "destinar",
+"en": "to allocate",
+"group": "ar"
+},
+{
+"pt": "destruir",
+"en": "to destroy",
+"group": "ir"
+},
+{
+"pt": "desviar",
+"en": "to dodge",
+"group": "ar"
+},
+{
+"pt": "detectar",
+"en": "to detect",
+"group": "ar"
+},
+{
+"pt": "deter",
+"en": "to detain",
+"group": "er"
+},
+{
+"pt": "determinar",
+"en": "to determine",
+"group": "ar"
+},
+{
+"pt": "detestar",
+"en": "to detest",
+"group": "ar"
+},
+{
+"pt": "dever",
+"en": "to duty",
+"group": "er"
+},
+{
+"pt": "devolver",
+"en": "to give back",
+"group": "er"
+},
+{
+"pt": "devorar",
+"en": "to devour",
+"group": "ar"
+},
+{
+"pt": "diferenciar",
+"en": "to differentiate",
+"group": "ar"
+},
+{
+"pt": "diferir",
+"en": "to differ",
+"group": "ir"
+},
+{
+"pt": "dificultar",
+"en": "to hinder",
+"group": "ar"
+},
+{
+"pt": "diminuir",
+"en": "to decrease",
+"group": "ir"
+},
+{
+"pt": "dirigir",
+"en": "to drive",
+"group": "ir"
+},
+{
+"pt": "disciplinar",
+"en": "to disciplinary",
+"group": "ar"
+},
+{
+"pt": "discutir",
+"en": "to discuss",
+"group": "ir"
+},
+{
+"pt": "disfarçar",
+"en": "to disguise",
+"group": "ar"
+},
+{
+"pt": "disparar",
+"en": "to shoot",
+"group": "ar"
+},
+{
+"pt": "dispensar",
+"en": "to dismiss",
+"group": "ar"
+},
+{
+"pt": "dispersar",
+"en": "to disperse",
+"group": "ar"
+},
+{
+"pt": "disponibilizar",
+"en": "to make available",
+"group": "ar"
+},
+{
+"pt": "dispor",
+"en": "to dispose",
+"group": "or"
+},
+{
+"pt": "disputar",
+"en": "to dispute",
+"group": "ar"
+},
+{
+"pt": "dissolver",
+"en": "to dissolve",
+"group": "er"
+},
+{
+"pt": "distinguir",
+"en": "to distinguish",
+"group": "ir"
+},
+{
+"pt": "distrair",
+"en": "to distract",
+"group": "ir"
+},
+{
+"pt": "distribuir",
+"en": "to distribute",
+"group": "ir"
+},
+{
+"pt": "ditar",
+"en": "to dictate",
+"group": "ar"
+},
+{
+"pt": "divertir",
+"en": "to amuse",
+"group": "ir"
+},
+{
+"pt": "dividir",
+"en": "to divide",
+"group": "ir"
+},
+{
+"pt": "divulgar",
+"en": "to disclose",
+"group": "ar"
+},
+{
+"pt": "dizer",
+"en": "to say",
+"group": "er"
+},
+{
+"pt": "doar",
+"en": "to donate",
+"group": "ar"
+},
+{
+"pt": "dobrar",
+"en": "to bend",
+"group": "ar"
+},
+{
+"pt": "doer",
+"en": "to hurt",
+"group": "er"
+},
+{
+"pt": "dominar",
+"en": "to master",
+"group": "ar"
+},
+{
+"pt": "dormir",
+"en": "to sleep",
+"group": "ir"
+},
+{
+"pt": "dotar",
+"en": "to endow",
+"group": "ar"
+},
+{
+"pt": "durar",
+"en": "to last",
+"group": "ar"
+},
+{
+"pt": "duvidar",
+"en": "to doubt",
+"group": "ar"
+},
+{
+"pt": "edificar",
+"en": "to build",
+"group": "ar"
+},
+{
+"pt": "efectuar",
+"en": "to carry out",
+"group": "ar"
+},
+{
+"pt": "elaborar",
+"en": "to elaborate",
+"group": "ar"
+},
+{
+"pt": "eleger",
+"en": "to elect",
+"group": "er"
+},
+{
+"pt": "elevar",
+"en": "to elevate",
+"group": "ar"
+},
+{
+"pt": "eliminar",
+"en": "to eliminate",
+"group": "ar"
+},
+{
+"pt": "elogiar",
+"en": "to praise",
+"group": "ar"
+},
+{
+"pt": "embarcar",
+"en": "to board",
+"group": "ar"
+},
+{
+"pt": "emergir",
+"en": "to emerge",
+"group": "ir"
+},
+{
+"pt": "emigrar",
+"en": "to emigrate",
+"group": "ar"
+},
+{
+"pt": "emitir",
+"en": "to issue",
+"group": "ir"
+},
+{
+"pt": "empatar",
+"en": "to tie",
+"group": "ar"
+},
+{
+"pt": "empenhar",
+"en": "to pledge",
+"group": "ar"
+},
+{
+"pt": "empreender",
+"en": "to undertake",
+"group": "er"
+},
+{
+"pt": "empregar",
+"en": "to employ",
+"group": "ar"
+},
+{
+"pt": "emprestar",
+"en": "to loan",
+"group": "ar"
+},
+{
+"pt": "empurrar",
+"en": "to push",
+"group": "ar"
+},
+{
+"pt": "encaminhar",
+"en": "to forward",
+"group": "ar"
+},
+{
+"pt": "encarar",
+"en": "to stare",
+"group": "ar"
+},
+{
+"pt": "encarregar",
+"en": "to charge",
+"group": "ar"
+},
+{
+"pt": "encerrar",
+"en": "to close",
+"group": "ar"
+},
+{
+"pt": "encher",
+"en": "to fill",
+"group": "er"
+},
+{
+"pt": "encolher",
+"en": "to shrink",
+"group": "er"
+},
+{
+"pt": "encomendar",
+"en": "to order",
+"group": "ar"
+},
+{
+"pt": "encontrar",
+"en": "to meet",
+"group": "ar"
+},
+{
+"pt": "encostar",
+"en": "to pull over",
+"group": "ar"
+},
+{
+"pt": "enfatizar",
+"en": "to emphasize",
+"group": "ar"
+},
+{
+"pt": "enfiar",
+"en": "to stick",
+"group": "ar"
+},
+{
+"pt": "enfrentar",
+"en": "to face",
+"group": "ar"
+},
+{
+"pt": "enganar",
+"en": "to deceive",
+"group": "ar"
+},
+{
+"pt": "englobar",
+"en": "to encompass",
+"group": "ar"
+},
+{
+"pt": "engolir",
+"en": "to swallow",
+"group": "ir"
+},
+{
+"pt": "enriquecer",
+"en": "to enrich",
+"group": "er"
+},
+{
+"pt": "enrolar",
+"en": "to curl",
+"group": "ar"
+},
+{
+"pt": "ensaiar",
+"en": "to rehearse",
+"group": "ar"
+},
+{
+"pt": "ensinar",
+"en": "to teach",
+"group": "ar"
+},
+{
+"pt": "entender",
+"en": "to understand",
+"group": "er"
+},
+{
+"pt": "enterrar",
+"en": "to bury",
+"group": "ar"
+},
+{
+"pt": "entrar",
+"en": "to enter",
+"group": "ar"
+},
+{
+"pt": "entregar",
+"en": "to deliver",
+"group": "ar"
+},
+{
+"pt": "envelhecer",
+"en": "to age",
+"group": "er"
+},
+{
+"pt": "enviar",
+"en": "to send",
+"group": "ar"
+},
+{
+"pt": "envolver",
+"en": "to involve",
+"group": "er"
+},
+{
+"pt": "enxergar",
+"en": "to see",
+"group": "ar"
+},
+{
+"pt": "enxugar",
+"en": "to dry",
+"group": "ar"
+},
+{
+"pt": "equivaler",
+"en": "to equate",
+"group": "er"
+},
+{
+"pt": "erguer",
+"en": "to lift",
+"group": "er"
+},
+{
+"pt": "errar",
+"en": "to err",
+"group": "ar"
+},
+{
+"pt": "escalar",
+"en": "to climb",
+"group": "ar"
+},
+{
+"pt": "escapar",
+"en": "to escape",
+"group": "ar"
+},
+{
+"pt": "esclarecer",
+"en": "to clarify",
+"group": "er"
+},
+{
+"pt": "escolher",
+"en": "to choose",
+"group": "er"
+},
+{
+"pt": "esconder",
+"en": "to hide",
+"group": "er"
+},
+{
+"pt": "escorregar",
+"en": "to slip",
+"group": "ar"
+},
+{
+"pt": "escorrer",
+"en": "to drip",
+"group": "er"
+},
+{
+"pt": "escrever",
+"en": "to write",
+"group": "er"
+},
+{
+"pt": "escutar",
+"en": "to listen",
+"group": "ar"
+},
+{
+"pt": "esforçar",
+"en": "to strive",
+"group": "ar"
+},
+{
+"pt": "esfregar",
+"en": "to scrub",
+"group": "ar"
+},
+{
+"pt": "esgotar",
+"en": "to exhaust",
+"group": "ar"
+},
+{
+"pt": "esmagar",
+"en": "to smash",
+"group": "ar"
+},
+{
+"pt": "espalhar",
+"en": "to spread",
+"group": "ar"
+},
+{
+"pt": "espantar",
+"en": "to scare away",
+"group": "ar"
+},
+{
+"pt": "especificar",
+"en": "to specify",
+"group": "ar"
+},
+{
+"pt": "esperar",
+"en": "to wait",
+"group": "ar"
+},
+{
+"pt": "espiar",
+"en": "to spy",
+"group": "ar"
+},
+{
+"pt": "espreitar",
+"en": "to peek",
+"group": "ar"
+},
+{
+"pt": "esquecer",
+"en": "to forget",
+"group": "er"
+},
+{
+"pt": "estabelecer",
+"en": "to establish",
+"group": "er"
+},
+{
+"pt": "estacionar",
+"en": "to park",
+"group": "ar"
+},
+{
+"pt": "estalar",
+"en": "to snap",
+"group": "ar"
+},
+{
+"pt": "estar",
+"en": "to be",
+"group": "ar"
+},
+{
+"pt": "estender",
+"en": "to extend",
+"group": "er"
+},
+{
+"pt": "estimar",
+"en": "to estimate",
+"group": "ar"
+},
+{
+"pt": "estimular",
+"en": "to encourage",
+"group": "ar"
+},
+{
+"pt": "estragar",
+"en": "to spoil",
+"group": "ar"
+},
+{
+"pt": "estranhar",
+"en": "to wonder",
+"group": "ar"
+},
+{
+"pt": "estrear",
+"en": "to premier",
+"group": "ar"
+},
+{
+"pt": "estremecer",
+"en": "to shudder",
+"group": "er"
+},
+{
+"pt": "estudar",
+"en": "to study",
+"group": "ar"
+},
+{
+"pt": "evidenciar",
+"en": "to evidence",
+"group": "ar"
+},
+{
+"pt": "evitar",
+"en": "to avoid",
+"group": "ar"
+},
+{
+"pt": "evocar",
+"en": "to evoke",
+"group": "ar"
+},
+{
+"pt": "evoluir",
+"en": "to evolve",
+"group": "ir"
+},
+{
+"pt": "examinar",
+"en": "to examine",
+"group": "ar"
+},
+{
+"pt": "exceder",
+"en": "to exceed",
+"group": "er"
+},
+{
+"pt": "exclamar",
+"en": "to exclaim",
+"group": "ar"
+},
+{
+"pt": "excluir",
+"en": "to delete",
+"group": "ir"
+},
+{
+"pt": "executar",
+"en": "to execute",
+"group": "ar"
+},
+{
+"pt": "exercer",
+"en": "to exercise",
+"group": "er"
+},
+{
+"pt": "exibir",
+"en": "to display",
+"group": "ir"
+},
+{
+"pt": "exigir",
+"en": "to demand",
+"group": "ir"
+},
+{
+"pt": "existir",
+"en": "to exist",
+"group": "ir"
+},
+{
+"pt": "expandir",
+"en": "to expand",
+"group": "ir"
+},
+{
+"pt": "experimentar",
+"en": "to experiment",
+"group": "ar"
+},
+{
+"pt": "explicar",
+"en": "to explain",
+"group": "ar"
+},
+{
+"pt": "explodir",
+"en": "to explode",
+"group": "ir"
+},
+{
+"pt": "explorar",
+"en": "to explore",
+"group": "ar"
+},
+{
+"pt": "expor",
+"en": "to expose",
+"group": "or"
+},
+{
+"pt": "exportar",
+"en": "to export",
+"group": "ar"
+},
+{
+"pt": "expressar",
+"en": "to express",
+"group": "ar"
+},
+{
+"pt": "exprimir",
+"en": "to express",
+"group": "ir"
+},
+{
+"pt": "expulsar",
+"en": "to kick out",
+"group": "ar"
+},
+{
+"pt": "extinguir",
+"en": "to extinguish",
+"group": "ir"
+},
+{
+"pt": "extrair",
+"en": "to extract",
+"group": "ir"
+},
+{
+"pt": "fabricar",
+"en": "to manufacture",
+"group": "ar"
+},
+{
+"pt": "facilitar",
+"en": "to facilitate",
+"group": "ar"
+},
+{
+"pt": "falar",
+"en": "to speak",
+"group": "ar"
+},
+{
+"pt": "falecer",
+"en": "to die",
+"group": "er"
+},
+{
+"pt": "falhar",
+"en": "to fail",
+"group": "ar"
+},
+{
+"pt": "faltar",
+"en": "to miss",
+"group": "ar"
+},
+{
+"pt": "fartar",
+"en": "to satiate",
+"group": "ar"
+},
+{
+"pt": "favorecer",
+"en": "to favor",
+"group": "er"
+},
+{
+"pt": "fazer",
+"en": "to do",
+"group": "er"
+},
+{
+"pt": "fechar",
+"en": "to close",
+"group": "ar"
+},
+{
+"pt": "ferir",
+"en": "to hurt",
+"group": "ir"
+},
+{
+"pt": "ferver",
+"en": "to boil",
+"group": "er"
+},
+{
+"pt": "fiar",
+"en": "to spin",
+"group": "ar"
+},
+{
+"pt": "ficar",
+"en": "to stay",
+"group": "ar"
+},
+{
+"pt": "figurar",
+"en": "to figure",
+"group": "ar"
+},
+{
+"pt": "filmar",
+"en": "to film",
+"group": "ar"
+},
+{
+"pt": "finalizar",
+"en": "to finalize",
+"group": "ar"
+},
+{
+"pt": "financiar",
+"en": "to finance",
+"group": "ar"
+},
+{
+"pt": "findar",
+"en": "to end",
+"group": "ar"
+},
+{
+"pt": "fingir",
+"en": "to fake",
+"group": "ir"
+},
+{
+"pt": "firmar",
+"en": "to firm",
+"group": "ar"
+},
+{
+"pt": "fiscalizar",
+"en": "to inspect",
+"group": "ar"
+},
+{
+"pt": "fitar",
+"en": "to stare",
+"group": "ar"
+},
+{
+"pt": "fixar",
+"en": "to fix",
+"group": "ar"
+},
+{
+"pt": "florescer",
+"en": "to bloom",
+"group": "er"
+},
+{
+"pt": "fluir",
+"en": "to flow",
+"group": "ir"
+},
+{
+"pt": "flutuar",
+"en": "to float",
+"group": "ar"
+},
+{
+"pt": "formar",
+"en": "to form",
+"group": "ar"
+},
+{
+"pt": "formular",
+"en": "to formulate",
+"group": "ar"
+},
+{
+"pt": "fornecer",
+"en": "to supply",
+"group": "er"
+},
+{
+"pt": "fortalecer",
+"en": "to strengthen",
+"group": "er"
+},
+{
+"pt": "forçar",
+"en": "to force",
+"group": "ar"
+},
+{
+"pt": "fotografar",
+"en": "to photograph",
+"group": "ar"
+},
+{
+"pt": "frequentar",
+"en": "to attend",
+"group": "ar"
+},
+{
+"pt": "frisar",
+"en": "to crimp",
+"group": "ar"
+},
+{
+"pt": "fugir",
+"en": "to escape",
+"group": "ir"
+},
+{
+"pt": "fumar",
+"en": "to smoke",
+"group": "ar"
+},
+{
+"pt": "funcionar",
+"en": "to work",
+"group": "ar"
+},
+{
+"pt": "fundar",
+"en": "to found",
+"group": "ar"
+},
+{
+"pt": "fundir",
+"en": "to merge",
+"group": "ir"
+},
+{
+"pt": "furar",
+"en": "to pierce",
+"group": "ar"
+},
+{
+"pt": "ganhar",
+"en": "to win",
+"group": "ar"
+},
+{
+"pt": "garantir",
+"en": "to guarantee",
+"group": "ir"
+},
+{
+"pt": "gastar",
+"en": "to spend",
+"group": "ar"
+},
+{
+"pt": "gemer",
+"en": "to moan",
+"group": "er"
+},
+{
+"pt": "gerar",
+"en": "to generate",
+"group": "ar"
+},
+{
+"pt": "gerir",
+"en": "to manage",
+"group": "ir"
+},
+{
+"pt": "girar",
+"en": "to spin",
+"group": "ar"
+},
+{
+"pt": "gostar",
+"en": "to like",
+"group": "ar"
+},
+{
+"pt": "governar",
+"en": "to rule",
+"group": "ar"
+},
+{
+"pt": "gozar",
+"en": "to enjoy",
+"group": "ar"
+},
+{
+"pt": "gravar",
+"en": "to record",
+"group": "ar"
+},
+{
+"pt": "gritar",
+"en": "to shout out",
+"group": "ar"
+},
+{
+"pt": "guardar",
+"en": "to save",
+"group": "ar"
+},
+{
+"pt": "guiar",
+"en": "to guide",
+"group": "ar"
+},
+{
+"pt": "habitar",
+"en": "to dwell",
+"group": "ar"
+},
+{
+"pt": "habituar",
+"en": "to accustom",
+"group": "ar"
+},
+{
+"pt": "haver",
+"en": "to exist (there is/are)",
+"group": "er"
+},
+{
+"pt": "herdar",
+"en": "to inherit",
+"group": "ar"
+},
+{
+"pt": "hesitar",
+"en": "to hesitate",
+"group": "ar"
+},
+{
+"pt": "homenagear",
+"en": "to honor",
+"group": "ar"
+},
+{
+"pt": "identificar",
+"en": "to identify",
+"group": "ar"
+},
+{
+"pt": "ignorar",
+"en": "to ignore",
+"group": "ar"
+},
+{
+"pt": "iluminar",
+"en": "to illuminate",
+"group": "ar"
+},
+{
+"pt": "ilustrar",
+"en": "to illustrate",
+"group": "ar"
+},
+{
+"pt": "imaginar",
+"en": "to imagine",
+"group": "ar"
+},
+{
+"pt": "imitar",
+"en": "to imitate",
+"group": "ar"
+},
+{
+"pt": "impedir",
+"en": "to prevent",
+"group": "ir"
+},
+{
+"pt": "implantar",
+"en": "to deploy",
+"group": "ar"
+},
+{
+"pt": "implementar",
+"en": "to implement",
+"group": "ar"
+},
+{
+"pt": "implicar",
+"en": "to imply",
+"group": "ar"
+},
+{
+"pt": "impor",
+"en": "to impose",
+"group": "or"
+},
+{
+"pt": "importar",
+"en": "to import",
+"group": "ar"
+},
+{
+"pt": "impressionar",
+"en": "to impress",
+"group": "ar"
+},
+{
+"pt": "imprimir",
+"en": "to print out",
+"group": "ir"
+},
+{
+"pt": "improvisar",
+"en": "to improvise",
+"group": "ar"
+},
+{
+"pt": "inaugurar",
+"en": "to inaugurate",
+"group": "ar"
+},
+{
+"pt": "incentivar",
+"en": "to encourage",
+"group": "ar"
+},
+{
+"pt": "incidir",
+"en": "to focus",
+"group": "ir"
+},
+{
+"pt": "inclinar",
+"en": "to lean",
+"group": "ar"
+},
+{
+"pt": "incluir",
+"en": "to include",
+"group": "ir"
+},
+{
+"pt": "incomodar",
+"en": "to disturb",
+"group": "ar"
+},
+{
+"pt": "incorporar",
+"en": "to incorporate",
+"group": "ar"
+},
+{
+"pt": "indagar",
+"en": "to inquire",
+"group": "ar"
+},
+{
+"pt": "indicar",
+"en": "to indicate",
+"group": "ar"
+},
+{
+"pt": "induzir",
+"en": "to induce",
+"group": "ir"
+},
+{
+"pt": "influenciar",
+"en": "to influence",
+"group": "ar"
+},
+{
+"pt": "informar",
+"en": "to inform",
+"group": "ar"
+},
+{
+"pt": "ingressar",
+"en": "to join",
+"group": "ar"
+},
+{
+"pt": "iniciar",
+"en": "to start",
+"group": "ar"
+},
+{
+"pt": "inserir",
+"en": "to insert",
+"group": "ir"
+},
+{
+"pt": "insistir",
+"en": "to insist",
+"group": "ir"
+},
+{
+"pt": "inspirar",
+"en": "to inspire",
+"group": "ar"
+},
+{
+"pt": "instalar",
+"en": "to install",
+"group": "ar"
+},
+{
+"pt": "instituir",
+"en": "to institute",
+"group": "ir"
+},
+{
+"pt": "integrar",
+"en": "to integrate",
+"group": "ar"
+},
+{
+"pt": "intensificar",
+"en": "to intensify",
+"group": "ar"
+},
+{
+"pt": "interessar",
+"en": "to interest",
+"group": "ar"
+},
+{
+"pt": "interferir",
+"en": "to interfere",
+"group": "ir"
+},
+{
+"pt": "interpretar",
+"en": "to interpret",
+"group": "ar"
+},
+{
+"pt": "interrogar",
+"en": "to interrogate",
+"group": "ar"
+},
+{
+"pt": "interromper",
+"en": "to interrupt",
+"group": "er"
+},
+{
+"pt": "intervir",
+"en": "to intervene",
+"group": "ir"
+},
+{
+"pt": "introduzir",
+"en": "to introduce",
+"group": "ir"
+},
+{
+"pt": "invadir",
+"en": "to break into",
+"group": "ir"
+},
+{
+"pt": "inventar",
+"en": "to invent",
+"group": "ar"
+},
+{
+"pt": "inverter",
+"en": "to reverse",
+"group": "er"
+},
+{
+"pt": "investigar",
+"en": "to investigate",
+"group": "ar"
+},
+{
+"pt": "investir",
+"en": "to invest",
+"group": "ir"
+},
+{
+"pt": "invocar",
+"en": "to summon up",
+"group": "ar"
+},
+{
+"pt": "ir",
+"en": "to go",
+"group": "ir"
+},
+{
+"pt": "irar",
+"en": "to anger",
+"group": "ar"
+},
+{
+"pt": "irritar",
+"en": "to irritate",
+"group": "ar"
+},
+{
+"pt": "isolar",
+"en": "to isolate",
+"group": "ar"
+},
+{
+"pt": "jantar",
+"en": "to have dinner",
+"group": "ar"
+},
+{
+"pt": "jazer",
+"en": "to lie",
+"group": "er"
+},
+{
+"pt": "jogar",
+"en": "to play",
+"group": "ar"
+},
+{
+"pt": "julgar",
+"en": "to judge",
+"group": "ar"
+},
+{
+"pt": "juntar",
+"en": "to bring together",
+"group": "ar"
+},
+{
+"pt": "jurar",
+"en": "to swear",
+"group": "ar"
+},
+{
+"pt": "justificar",
+"en": "to justify",
+"group": "ar"
+},
+{
+"pt": "lamentar",
+"en": "to lament",
+"group": "ar"
+},
+{
+"pt": "lançar",
+"en": "to throw",
+"group": "ar"
+},
+{
+"pt": "largar",
+"en": "to drop",
+"group": "ar"
+},
+{
+"pt": "lavar",
+"en": "to wash",
+"group": "ar"
+},
+{
+"pt": "leccionar",
+"en": "to teach",
+"group": "ar"
+},
+{
+"pt": "lembrar",
+"en": "to remember",
+"group": "ar"
+},
+{
+"pt": "ler",
+"en": "to read",
+"group": "er"
+},
+{
+"pt": "levantar",
+"en": "to rise",
+"group": "ar"
+},
+{
+"pt": "levar",
+"en": "to take",
+"group": "ar"
+},
+{
+"pt": "liberar",
+"en": "to release",
+"group": "ar"
+},
+{
+"pt": "libertar",
+"en": "to release",
+"group": "ar"
+},
+{
+"pt": "licenciar",
+"en": "to license",
+"group": "ar"
+},
+{
+"pt": "lidar",
+"en": "to lead",
+"group": "ar"
+},
+{
+"pt": "liderar",
+"en": "to lead",
+"group": "ar"
+},
+{
+"pt": "ligar",
+"en": "to connect",
+"group": "ar"
+},
+{
+"pt": "limitar",
+"en": "to limit",
+"group": "ar"
+},
+{
+"pt": "limpar",
+"en": "to clean",
+"group": "ar"
+},
+{
+"pt": "livrar",
+"en": "to rid",
+"group": "ar"
+},
+{
+"pt": "localizar",
+"en": "to locate",
+"group": "ar"
+},
+{
+"pt": "lutar",
+"en": "to fight",
+"group": "ar"
+},
+{
+"pt": "mandar",
+"en": "to send",
+"group": "ar"
+},
+{
+"pt": "manifestar",
+"en": "to manifest",
+"group": "ar"
+},
+{
+"pt": "manter",
+"en": "to maintain",
+"group": "er"
+},
+{
+"pt": "marcar",
+"en": "to mark",
+"group": "ar"
+},
+{
+"pt": "marchar",
+"en": "to march",
+"group": "ar"
+},
+{
+"pt": "matar",
+"en": "to kill",
+"group": "ar"
+},
+{
+"pt": "medir",
+"en": "to measure",
+"group": "ir"
+},
+{
+"pt": "meditar",
+"en": "to meditate",
+"group": "ar"
+},
+{
+"pt": "melhorar",
+"en": "to improve",
+"group": "ar"
+},
+{
+"pt": "mencionar",
+"en": "to mention",
+"group": "ar"
+},
+{
+"pt": "mentir",
+"en": "to lie",
+"group": "ir"
+},
+{
+"pt": "merecer",
+"en": "to deserve",
+"group": "er"
+},
+{
+"pt": "mergulhar",
+"en": "to dive",
+"group": "ar"
+},
+{
+"pt": "meter",
+"en": "to putto in",
+"group": "er"
+},
+{
+"pt": "mexer",
+"en": "to mix",
+"group": "er"
+},
+{
+"pt": "misturar",
+"en": "to mix",
+"group": "ar"
+},
+{
+"pt": "mobilizar",
+"en": "to mobilize",
+"group": "ar"
+},
+{
+"pt": "modificar",
+"en": "to modify",
+"group": "ar"
+},
+{
+"pt": "moer",
+"en": "to grind",
+"group": "er"
+},
+{
+"pt": "montar",
+"en": "to assemble",
+"group": "ar"
+},
+{
+"pt": "morar",
+"en": "to live",
+"group": "ar"
+},
+{
+"pt": "morder",
+"en": "to bite",
+"group": "er"
+},
+{
+"pt": "morrer",
+"en": "to die",
+"group": "er"
+},
+{
+"pt": "mostrar",
+"en": "to show",
+"group": "ar"
+},
+{
+"pt": "motivar",
+"en": "to motivate",
+"group": "ar"
+},
+{
+"pt": "mover",
+"en": "to move",
+"group": "er"
+},
+{
+"pt": "movimentar",
+"en": "to move",
+"group": "ar"
+},
+{
+"pt": "mudar",
+"en": "to change",
+"group": "ar"
+},
+{
+"pt": "multiplicar",
+"en": "to multiply",
+"group": "ar"
+},
+{
+"pt": "murmurar",
+"en": "to murmur",
+"group": "ar"
+},
+{
+"pt": "nadar",
+"en": "to swim",
+"group": "ar"
+},
+{
+"pt": "namorar",
+"en": "to fall in love",
+"group": "ar"
+},
+{
+"pt": "narrar",
+"en": "to narrate",
+"group": "ar"
+},
+{
+"pt": "nascer",
+"en": "to be born",
+"group": "er"
+},
+{
+"pt": "navegar",
+"en": "to browse",
+"group": "ar"
+},
+{
+"pt": "necessitar",
+"en": "to need",
+"group": "ar"
+},
+{
+"pt": "negar",
+"en": "to deny",
+"group": "ar"
+},
+{
+"pt": "negociar",
+"en": "to negotiate",
+"group": "ar"
+},
+{
+"pt": "nomear",
+"en": "to name",
+"group": "ar"
+},
+{
+"pt": "notar",
+"en": "to notice",
+"group": "ar"
+},
+{
+"pt": "noticiar",
+"en": "to report",
+"group": "ar"
+},
+{
+"pt": "obedecer",
+"en": "to obey",
+"group": "er"
+},
+{
+"pt": "obrigar",
+"en": "to force",
+"group": "ar"
+},
+{
+"pt": "observar",
+"en": "to observe",
+"group": "ar"
+},
+{
+"pt": "obter",
+"en": "to obtain",
+"group": "er"
+},
+{
+"pt": "ocorrer",
+"en": "to occur",
+"group": "er"
+},
+{
+"pt": "ocultar",
+"en": "to hide",
+"group": "ar"
+},
+{
+"pt": "ocupar",
+"en": "to occupy",
+"group": "ar"
+},
+{
+"pt": "odiar",
+"en": "to hate",
+"group": "ar"
+},
+{
+"pt": "ofender",
+"en": "to offend",
+"group": "er"
+},
+{
+"pt": "oferecer",
+"en": "to offer",
+"group": "er"
+},
+{
+"pt": "olhar",
+"en": "to look",
+"group": "ar"
+},
+{
+"pt": "operar",
+"en": "to operate",
+"group": "ar"
+},
+{
+"pt": "opor",
+"en": "to oppose",
+"group": "or"
+},
+{
+"pt": "optar",
+"en": "to choose",
+"group": "ar"
+},
+{
+"pt": "ordenar",
+"en": "to order",
+"group": "ar"
+},
+{
+"pt": "organizar",
+"en": "to organize",
+"group": "ar"
+},
+{
+"pt": "orientar",
+"en": "to guide",
+"group": "ar"
+},
+{
+"pt": "originar",
+"en": "to originate",
+"group": "ar"
+},
+{
+"pt": "oscilar",
+"en": "to oscillate",
+"group": "ar"
+},
+{
+"pt": "ostentar",
+"en": "to boast",
+"group": "ar"
+},
+{
+"pt": "ousar",
+"en": "to dare",
+"group": "ar"
+},
+{
+"pt": "ouvir",
+"en": "to hear",
+"group": "ir"
+},
+{
+"pt": "pagar",
+"en": "to pay",
+"group": "ar"
+},
+{
+"pt": "pairar",
+"en": "to hover",
+"group": "ar"
+},
+{
+"pt": "parar",
+"en": "to stop",
+"group": "ar"
+},
+{
+"pt": "parecer",
+"en": "to seem",
+"group": "er"
+},
+{
+"pt": "parir",
+"en": "to give birth",
+"group": "ir"
+},
+{
+"pt": "participar",
+"en": "to participate",
+"group": "ar"
+},
+{
+"pt": "partilhar",
+"en": "to share",
+"group": "ar"
+},
+{
+"pt": "partir",
+"en": "to leave",
+"group": "ir"
+},
+{
+"pt": "passar",
+"en": "to spend",
+"group": "ar"
+},
+{
+"pt": "passear",
+"en": "to stroll",
+"group": "ar"
+},
+{
+"pt": "pedir",
+"en": "to ask",
+"group": "ir"
+},
+{
+"pt": "pegar",
+"en": "to take",
+"group": "ar"
+},
+{
+"pt": "pender",
+"en": "to hang",
+"group": "er"
+},
+{
+"pt": "penetrar",
+"en": "to penetrate",
+"group": "ar"
+},
+{
+"pt": "pensar",
+"en": "to think",
+"group": "ar"
+},
+{
+"pt": "perceber",
+"en": "to perceive",
+"group": "er"
+},
+{
+"pt": "percorrer",
+"en": "to go through",
+"group": "er"
+},
+{
+"pt": "perder",
+"en": "to lose",
+"group": "er"
+},
+{
+"pt": "perdoar",
+"en": "to forgive",
+"group": "ar"
+},
+{
+"pt": "perguntar",
+"en": "to ask",
+"group": "ar"
+},
+{
+"pt": "permanecer",
+"en": "to stay",
+"group": "er"
+},
+{
+"pt": "permitir",
+"en": "to allow",
+"group": "ir"
+},
+{
+"pt": "perseguir",
+"en": "to chase",
+"group": "ir"
+},
+{
+"pt": "persistir",
+"en": "to persist",
+"group": "ir"
+},
+{
+"pt": "pertencer",
+"en": "to belong",
+"group": "er"
+},
+{
+"pt": "perturbar",
+"en": "to disturb",
+"group": "ar"
+},
+{
+"pt": "pesar",
+"en": "to weight",
+"group": "ar"
+},
+{
+"pt": "pescar",
+"en": "to fish",
+"group": "ar"
+},
+{
+"pt": "pesquisar",
+"en": "to look for",
+"group": "ar"
+},
+{
+"pt": "picar",
+"en": "to sting",
+"group": "ar"
+},
+{
+"pt": "pintar",
+"en": "to paint",
+"group": "ar"
+},
+{
+"pt": "pisar",
+"en": "to step",
+"group": "ar"
+},
+{
+"pt": "planejar",
+"en": "to plan",
+"group": "ar"
+},
+{
+"pt": "plantar",
+"en": "to plant",
+"group": "ar"
+},
+{
+"pt": "poder",
+"en": "to power",
+"group": "er"
+},
+{
+"pt": "ponderar",
+"en": "to ponder",
+"group": "ar"
+},
+{
+"pt": "possibilitar",
+"en": "to enable",
+"group": "ar"
+},
+{
+"pt": "possuir",
+"en": "to possess",
+"group": "ir"
+},
+{
+"pt": "poupar",
+"en": "to save",
+"group": "ar"
+},
+{
+"pt": "pousar",
+"en": "to land",
+"group": "ar"
+},
+{
+"pt": "praticar",
+"en": "to practice",
+"group": "ar"
+},
+{
+"pt": "preceder",
+"en": "to precede",
+"group": "er"
+},
+{
+"pt": "precipitar",
+"en": "to precipitate",
+"group": "ar"
+},
+{
+"pt": "precisar",
+"en": "to need",
+"group": "ar"
+},
+{
+"pt": "predominar",
+"en": "to predominate",
+"group": "ar"
+},
+{
+"pt": "preencher",
+"en": "to fill in",
+"group": "er"
+},
+{
+"pt": "preferir",
+"en": "to prefer",
+"group": "ir"
+},
+{
+"pt": "pregar",
+"en": "to preach",
+"group": "ar"
+},
+{
+"pt": "prejudicar",
+"en": "to harm",
+"group": "ar"
+},
+{
+"pt": "prender",
+"en": "to secure",
+"group": "er"
+},
+{
+"pt": "preocupar",
+"en": "to worry",
+"group": "ar"
+},
+{
+"pt": "preparar",
+"en": "to prepare",
+"group": "ar"
+},
+{
+"pt": "preservar",
+"en": "to preserve",
+"group": "ar"
+},
+{
+"pt": "presidir",
+"en": "to preside",
+"group": "ir"
+},
+{
+"pt": "pressentir",
+"en": "to envision",
+"group": "ir"
+},
+{
+"pt": "pressionar",
+"en": "to press",
+"group": "ar"
+},
+{
+"pt": "prestar",
+"en": "to provide",
+"group": "ar"
+},
+{
+"pt": "pretender",
+"en": "to intend",
+"group": "er"
+},
+{
+"pt": "prevalecer",
+"en": "to prevail",
+"group": "er"
+},
+{
+"pt": "prevenir",
+"en": "to prevent",
+"group": "ir"
+},
+{
+"pt": "prever",
+"en": "to predict",
+"group": "er"
+},
+{
+"pt": "proceder",
+"en": "to proceed",
+"group": "er"
+},
+{
+"pt": "processar",
+"en": "to process",
+"group": "ar"
+},
+{
+"pt": "proclamar",
+"en": "to proclaim",
+"group": "ar"
+},
+{
+"pt": "procurar",
+"en": "to search for",
+"group": "ar"
+},
+{
+"pt": "produzir",
+"en": "to produce",
+"group": "ir"
+},
+{
+"pt": "proferir",
+"en": "to utter",
+"group": "ir"
+},
+{
+"pt": "proibir",
+"en": "to forbid",
+"group": "ir"
+},
+{
+"pt": "projectar",
+"en": "to project",
+"group": "ar"
+},
+{
+"pt": "prolongar",
+"en": "to extend",
+"group": "ar"
+},
+{
+"pt": "prometer",
+"en": "to promise",
+"group": "er"
+},
+{
+"pt": "promover",
+"en": "to promote",
+"group": "er"
+},
+{
+"pt": "pronunciar",
+"en": "to pronounce",
+"group": "ar"
+},
+{
+"pt": "propor",
+"en": "to propose",
+"group": "or"
+},
+{
+"pt": "proporcionar",
+"en": "to provide",
+"group": "ar"
+},
+{
+"pt": "prosseguir",
+"en": "to proceed",
+"group": "ir"
+},
+{
+"pt": "proteger",
+"en": "to protect",
+"group": "er"
+},
+{
+"pt": "protestar",
+"en": "to protest",
+"group": "ar"
+},
+{
+"pt": "provar",
+"en": "to test",
+"group": "ar"
+},
+{
+"pt": "provir",
+"en": "to come",
+"group": "ir"
+},
+{
+"pt": "provocar",
+"en": "to tease",
+"group": "ar"
+},
+{
+"pt": "publicar",
+"en": "to publish",
+"group": "ar"
+},
+{
+"pt": "pular",
+"en": "to jump",
+"group": "ar"
+},
+{
+"pt": "punir",
+"en": "to punish",
+"group": "ir"
+},
+{
+"pt": "puxar",
+"en": "to pull",
+"group": "ar"
+},
+{
+"pt": "pôr",
+"en": "to put",
+"group": "or"
+},
+{
+"pt": "quebrar",
+"en": "to break",
+"group": "ar"
+},
+{
+"pt": "queimar",
+"en": "to burn",
+"group": "ar"
+},
+{
+"pt": "queixar",
+"en": "to complain",
+"group": "ar"
+},
+{
+"pt": "querer",
+"en": "to want",
+"group": "er"
+},
+{
+"pt": "questionar",
+"en": "to question",
+"group": "ar"
+},
+{
+"pt": "ranger",
+"en": "to creak",
+"group": "er"
+},
+{
+"pt": "rasgar",
+"en": "to tear apart",
+"group": "ar"
+},
+{
+"pt": "reafirmar",
+"en": "to reaffirm",
+"group": "ar"
+},
+{
+"pt": "reagir",
+"en": "to react",
+"group": "ir"
+},
+{
+"pt": "realizar",
+"en": "to accomplish",
+"group": "ar"
+},
+{
+"pt": "realçar",
+"en": "to enhance",
+"group": "ar"
+},
+{
+"pt": "reaparecer",
+"en": "to reappear",
+"group": "er"
+},
+{
+"pt": "rebater",
+"en": "to bat",
+"group": "er"
+},
+{
+"pt": "rebentar",
+"en": "to bust",
+"group": "ar"
+},
+{
+"pt": "recear",
+"en": "to fear",
+"group": "ar"
+},
+{
+"pt": "receber",
+"en": "to receive",
+"group": "er"
+},
+{
+"pt": "reclamar",
+"en": "to complain",
+"group": "ar"
+},
+{
+"pt": "recolher",
+"en": "to recall",
+"group": "er"
+},
+{
+"pt": "recomendar",
+"en": "to recommend",
+"group": "ar"
+},
+{
+"pt": "recomeçar",
+"en": "to restart",
+"group": "ar"
+},
+{
+"pt": "reconhecer",
+"en": "to recognize",
+"group": "er"
+},
+{
+"pt": "recordar",
+"en": "to remember",
+"group": "ar"
+},
+{
+"pt": "recorrer",
+"en": "to resort",
+"group": "er"
+},
+{
+"pt": "recuar",
+"en": "to back off",
+"group": "ar"
+},
+{
+"pt": "recuperar",
+"en": "to recover",
+"group": "ar"
+},
+{
+"pt": "recusar",
+"en": "to refuse",
+"group": "ar"
+},
+{
+"pt": "reduzir",
+"en": "to reduce",
+"group": "ir"
+},
+{
+"pt": "referir",
+"en": "to refer",
+"group": "ir"
+},
+{
+"pt": "reflectir",
+"en": "to reflect",
+"group": "ir"
+},
+{
+"pt": "reformar",
+"en": "to reform",
+"group": "ar"
+},
+{
+"pt": "reforçar",
+"en": "to reinforce",
+"group": "ar"
+},
+{
+"pt": "refugiar",
+"en": "to take refuge",
+"group": "ar"
+},
+{
+"pt": "reger",
+"en": "to rule",
+"group": "er"
+},
+{
+"pt": "registar",
+"en": "to register",
+"group": "ar"
+},
+{
+"pt": "registrar",
+"en": "to register",
+"group": "ar"
+},
+{
+"pt": "regressar",
+"en": "to return",
+"group": "ar"
+},
+{
+"pt": "regular",
+"en": "to regular",
+"group": "ar"
+},
+{
+"pt": "reinar",
+"en": "to reign",
+"group": "ar"
+},
+{
+"pt": "reivindicar",
+"en": "to claim",
+"group": "ar"
+},
+{
+"pt": "rejeitar",
+"en": "to reject",
+"group": "ar"
+},
+{
+"pt": "relacionar",
+"en": "to list",
+"group": "ar"
+},
+{
+"pt": "relatar",
+"en": "to report",
+"group": "ar"
+},
+{
+"pt": "relembrar",
+"en": "to remember",
+"group": "ar"
+},
+{
+"pt": "rematar",
+"en": "to finish off",
+"group": "ar"
+},
+{
+"pt": "remeter",
+"en": "to forward",
+"group": "er"
+},
+{
+"pt": "remover",
+"en": "to remove",
+"group": "er"
+},
+{
+"pt": "render",
+"en": "to render",
+"group": "er"
+},
+{
+"pt": "renovar",
+"en": "to renew",
+"group": "ar"
+},
+{
+"pt": "renunciar",
+"en": "to waive",
+"group": "ar"
+},
+{
+"pt": "reparar",
+"en": "to repair",
+"group": "ar"
+},
+{
+"pt": "repetir",
+"en": "to repeat",
+"group": "ir"
+},
+{
+"pt": "replicar",
+"en": "to replicate",
+"group": "ar"
+},
+{
+"pt": "repousar",
+"en": "to rest",
+"group": "ar"
+},
+{
+"pt": "representar",
+"en": "to represent",
+"group": "ar"
+},
+{
+"pt": "reprimir",
+"en": "to repress",
+"group": "ir"
+},
+{
+"pt": "reproduzir",
+"en": "to reproduce",
+"group": "ir"
+},
+{
+"pt": "requerer",
+"en": "to require",
+"group": "er"
+},
+{
+"pt": "reservar",
+"en": "to reserve",
+"group": "ar"
+},
+{
+"pt": "resgatar",
+"en": "to rescue",
+"group": "ar"
+},
+{
+"pt": "residir",
+"en": "to reside",
+"group": "ir"
+},
+{
+"pt": "resistir",
+"en": "to resist",
+"group": "ir"
+},
+{
+"pt": "resmungar",
+"en": "to grumble",
+"group": "ar"
+},
+{
+"pt": "resolver",
+"en": "to solve",
+"group": "er"
+},
+{
+"pt": "respeitar",
+"en": "to respect",
+"group": "ar"
+},
+{
+"pt": "respirar",
+"en": "to breathe",
+"group": "ar"
+},
+{
+"pt": "responder",
+"en": "to respond",
+"group": "er"
+},
+{
+"pt": "responsabilizar",
+"en": "to hold accountable",
+"group": "ar"
+},
+{
+"pt": "ressaltar",
+"en": "to emphasize",
+"group": "ar"
+},
+{
+"pt": "restabelecer",
+"en": "to restore",
+"group": "er"
+},
+{
+"pt": "restar",
+"en": "to remain",
+"group": "ar"
+},
+{
+"pt": "restaurar",
+"en": "to restore",
+"group": "ar"
+},
+{
+"pt": "restringir",
+"en": "to restrict",
+"group": "ir"
+},
+{
+"pt": "resultar",
+"en": "to result",
+"group": "ar"
+},
+{
+"pt": "resumir",
+"en": "to sum up",
+"group": "ir"
+},
+{
+"pt": "reter",
+"en": "to retain",
+"group": "er"
+},
+{
+"pt": "retirar",
+"en": "to remove",
+"group": "ar"
+},
+{
+"pt": "retomar",
+"en": "to resume",
+"group": "ar"
+},
+{
+"pt": "retornar",
+"en": "to turn back",
+"group": "ar"
+},
+{
+"pt": "retratar",
+"en": "to portray",
+"group": "ar"
+},
+{
+"pt": "reunir",
+"en": "to get together",
+"group": "ir"
+},
+{
+"pt": "revelar",
+"en": "to reveal",
+"group": "ar"
+},
+{
+"pt": "rever",
+"en": "to review",
+"group": "er"
+},
+{
+"pt": "revestir",
+"en": "to coat",
+"group": "ir"
+},
+{
+"pt": "rezar",
+"en": "to pray",
+"group": "ar"
+},
+{
+"pt": "rir",
+"en": "to laugh",
+"group": "ir"
+},
+{
+"pt": "rodar",
+"en": "to rotate",
+"group": "ar"
+},
+{
+"pt": "rodear",
+"en": "to surround",
+"group": "ar"
+},
+{
+"pt": "roer",
+"en": "to gnaw",
+"group": "er"
+},
+{
+"pt": "rolar",
+"en": "to roll",
+"group": "ar"
+},
+{
+"pt": "romper",
+"en": "to break up",
+"group": "er"
+},
+{
+"pt": "rondar",
+"en": "to prowlto blamear",
+"group": "ar"
+},
+{
+"pt": "roubar",
+"en": "to steal",
+"group": "ar"
+},
+{
+"pt": "roçar",
+"en": "to skim",
+"group": "ar"
+},
+{
+"pt": "saber",
+"en": "to know",
+"group": "er"
+},
+{
+"pt": "sacudir",
+"en": "to shake",
+"group": "ir"
+},
+{
+"pt": "sair",
+"en": "to go out",
+"group": "ir"
+},
+{
+"pt": "salientar",
+"en": "to stress",
+"group": "ar"
+},
+{
+"pt": "saltar",
+"en": "to jump",
+"group": "ar"
+},
+{
+"pt": "salvar",
+"en": "to save",
+"group": "ar"
+},
+{
+"pt": "satisfazer",
+"en": "to satisfy",
+"group": "er"
+},
+{
+"pt": "saudar",
+"en": "to salute",
+"group": "ar"
+},
+{
+"pt": "secar",
+"en": "to dry",
+"group": "ar"
+},
+{
+"pt": "seguir",
+"en": "to follow",
+"group": "ir"
+},
+{
+"pt": "segurar",
+"en": "to hold",
+"group": "ar"
+},
+{
+"pt": "seleccionar",
+"en": "to select",
+"group": "ar"
+},
+{
+"pt": "semear",
+"en": "to sow",
+"group": "ar"
+},
+{
+"pt": "sentar",
+"en": "to sit",
+"group": "ar"
+},
+{
+"pt": "sentir",
+"en": "to feel",
+"group": "ir"
+},
+{
+"pt": "separar",
+"en": "to separate",
+"group": "ar"
+},
+{
+"pt": "sequestrar",
+"en": "to kidnap",
+"group": "ar"
+},
+{
+"pt": "ser",
+"en": "to be",
+"group": "er"
+},
+{
+"pt": "servir",
+"en": "to serve",
+"group": "ir"
+},
+{
+"pt": "significar",
+"en": "to mean",
+"group": "ar"
+},
+{
+"pt": "situar",
+"en": "to situate",
+"group": "ar"
+},
+{
+"pt": "soar",
+"en": "to sound",
+"group": "ar"
+},
+{
+"pt": "sobrar",
+"en": "to left over",
+"group": "ar"
+},
+{
+"pt": "sobreviver",
+"en": "to survive",
+"group": "er"
+},
+{
+"pt": "sofrer",
+"en": "to suffer",
+"group": "er"
+},
+{
+"pt": "solicitar",
+"en": "to request",
+"group": "ar"
+},
+{
+"pt": "soltar",
+"en": "to release",
+"group": "ar"
+},
+{
+"pt": "soluçar",
+"en": "to hiccup",
+"group": "ar"
+},
+{
+"pt": "somar",
+"en": "to add",
+"group": "ar"
+},
+{
+"pt": "sonhar",
+"en": "to dream",
+"group": "ar"
+},
+{
+"pt": "soprar",
+"en": "to blow",
+"group": "ar"
+},
+{
+"pt": "sorrir",
+"en": "to smile",
+"group": "ir"
+},
+{
+"pt": "suar",
+"en": "to sweat",
+"group": "ar"
+},
+{
+"pt": "subir",
+"en": "to move up",
+"group": "ir"
+},
+{
+"pt": "sublinhar",
+"en": "to highlight",
+"group": "ar"
+},
+{
+"pt": "submeter",
+"en": "to submit",
+"group": "er"
+},
+{
+"pt": "substantivar",
+"en": "to substantive",
+"group": "ar"
+},
+{
+"pt": "substituir",
+"en": "to replace",
+"group": "ir"
+},
+{
+"pt": "suceder",
+"en": "to succeed",
+"group": "er"
+},
+{
+"pt": "sufocar",
+"en": "to suffocate",
+"group": "ar"
+},
+{
+"pt": "sugerir",
+"en": "to suggest",
+"group": "ir"
+},
+{
+"pt": "sujeitar",
+"en": "to subject",
+"group": "ar"
+},
+{
+"pt": "sumir",
+"en": "to disappear",
+"group": "ir"
+},
+{
+"pt": "superar",
+"en": "to overcome",
+"group": "ar"
+},
+{
+"pt": "supor",
+"en": "to suppose",
+"group": "or"
+},
+{
+"pt": "suportar",
+"en": "to support",
+"group": "ar"
+},
+{
+"pt": "surgir",
+"en": "to emerge",
+"group": "ir"
+},
+{
+"pt": "surpreender",
+"en": "to surprise",
+"group": "er"
+},
+{
+"pt": "suscitar",
+"en": "to arouse",
+"group": "ar"
+},
+{
+"pt": "suspeitar",
+"en": "to suspect",
+"group": "ar"
+},
+{
+"pt": "suspender",
+"en": "to suspend",
+"group": "er"
+},
+{
+"pt": "suspirar",
+"en": "to sigh",
+"group": "ar"
+},
+{
+"pt": "sustentar",
+"en": "to sustain",
+"group": "ar"
+},
+{
+"pt": "tapar",
+"en": "to close",
+"group": "ar"
+},
+{
+"pt": "tardar",
+"en": "to delay",
+"group": "ar"
+},
+{
+"pt": "tecer",
+"en": "to weave",
+"group": "er"
+},
+{
+"pt": "teimar",
+"en": "to stubborn",
+"group": "ar"
+},
+{
+"pt": "telefonar",
+"en": "to phone",
+"group": "ar"
+},
+{
+"pt": "temer",
+"en": "to fear",
+"group": "er"
+},
+{
+"pt": "tender",
+"en": "to tend",
+"group": "er"
+},
+{
+"pt": "tentar",
+"en": "to try",
+"group": "ar"
+},
+{
+"pt": "ter",
+"en": "to have",
+"group": "er"
+},
+{
+"pt": "terminar",
+"en": "to finish",
+"group": "ar"
+},
+{
+"pt": "testar",
+"en": "to test",
+"group": "ar"
+},
+{
+"pt": "tirar",
+"en": "to throw",
+"group": "ar"
+},
+{
+"pt": "tocar",
+"en": "to touch",
+"group": "ar"
+},
+{
+"pt": "tomar",
+"en": "to take",
+"group": "ar"
+},
+{
+"pt": "tombar",
+"en": "to topple",
+"group": "ar"
+},
+{
+"pt": "torcer",
+"en": "to twist",
+"group": "er"
+},
+{
+"pt": "tornar",
+"en": "to become",
+"group": "ar"
+},
+{
+"pt": "torturar",
+"en": "to torture",
+"group": "ar"
+},
+{
+"pt": "trabalhar",
+"en": "to work",
+"group": "ar"
+},
+{
+"pt": "traduzir",
+"en": "to translate",
+"group": "ir"
+},
+{
+"pt": "trair",
+"en": "to betray",
+"group": "ir"
+},
+{
+"pt": "transferir",
+"en": "to transfer",
+"group": "ir"
+},
+{
+"pt": "transformar",
+"en": "to transform",
+"group": "ar"
+},
+{
+"pt": "transmitir",
+"en": "to transmit",
+"group": "ir"
+},
+{
+"pt": "transportar",
+"en": "to carry",
+"group": "ar"
+},
+{
+"pt": "tratar",
+"en": "to deal with",
+"group": "ar"
+},
+{
+"pt": "travar",
+"en": "to lock",
+"group": "ar"
+},
+{
+"pt": "trazer",
+"en": "to bring",
+"group": "er"
+},
+{
+"pt": "traçar",
+"en": "to draw",
+"group": "ar"
+},
+{
+"pt": "treinar",
+"en": "to train",
+"group": "ar"
+},
+{
+"pt": "tremer",
+"en": "to shake",
+"group": "er"
+},
+{
+"pt": "trocar",
+"en": "to replace",
+"group": "ar"
+},
+{
+"pt": "ultrapassar",
+"en": "to surpass",
+"group": "ar"
+},
+{
+"pt": "unir",
+"en": "to join",
+"group": "ir"
+},
+{
+"pt": "usar",
+"en": "to use",
+"group": "ar"
+},
+{
+"pt": "utilizar",
+"en": "to use",
+"group": "ar"
+},
+{
+"pt": "vagar",
+"en": "to wander",
+"group": "ar"
+},
+{
+"pt": "valer",
+"en": "to worth",
+"group": "er"
+},
+{
+"pt": "variar",
+"en": "to vary",
+"group": "ar"
+},
+{
+"pt": "varrer",
+"en": "to sweep",
+"group": "er"
+},
+{
+"pt": "velar",
+"en": "to watch over",
+"group": "ar"
+},
+{
+"pt": "vencer",
+"en": "to win",
+"group": "er"
+},
+{
+"pt": "vender",
+"en": "to sell",
+"group": "er"
+},
+{
+"pt": "ver",
+"en": "to see",
+"group": "er"
+},
+{
+"pt": "verificar",
+"en": "to check",
+"group": "ar"
+},
+{
+"pt": "vestir",
+"en": "to wear",
+"group": "ir"
+},
+{
+"pt": "viabilizar",
+"en": "to enable",
+"group": "ar"
+},
+{
+"pt": "viajar",
+"en": "to travel",
+"group": "ar"
+},
+{
+"pt": "vibrar",
+"en": "to vibrate",
+"group": "ar"
+},
+{
+"pt": "vigiar",
+"en": "to watch",
+"group": "ar"
+},
+{
+"pt": "vingar",
+"en": "to avenge",
+"group": "ar"
+},
+{
+"pt": "violar",
+"en": "to violate",
+"group": "ar"
+},
+{
+"pt": "vir",
+"en": "to come over",
+"group": "ir"
+},
+{
+"pt": "virar",
+"en": "to turn",
+"group": "ar"
+},
+{
+"pt": "visar",
+"en": "to aim",
+"group": "ar"
+},
+{
+"pt": "visitar",
+"en": "to visit",
+"group": "ar"
+},
+{
+"pt": "viver",
+"en": "to live",
+"group": "er"
+},
+{
+"pt": "voar",
+"en": "to fly",
+"group": "ar"
+},
+{
+"pt": "voltar",
+"en": "to go back",
+"group": "ar"
+},
+{
+"pt": "votar",
+"en": "to vote",
+"group": "ar"
+}
+]
