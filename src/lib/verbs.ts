@@ -7,7 +7,7 @@ import phrasesData from '../data/phrases.json'
 
 export interface Verb { pt: string; en: string; group: string }
 export interface Cognate { en: string; pt: string; rule: string; gender?: string; pos?: string }
-export interface Rule { id: string; en: string; pt: string; title: string; gender?: string; note: string }
+export interface Rule { id: string; en: string; pt: string; title: string; gender?: string; note: string; why: string; kid: string; say?: string }
 
 export const VERBS = verbsData as Verb[]
 export const EXAMPLES = examplesData as Record<string, (string | null)[]>

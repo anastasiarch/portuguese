@@ -52,10 +52,17 @@ export default function Rules() {
       </div>
       {mode === 'quiz' ? <Quiz /> : (
         <>
+          <div className="card">
+            <b>What is a rule?</b> A rule is a magic swap: <i>English ending → Portuguese ending</i>. Learn one swap and you unlock
+            dozens of words for free. Example: every English word ending in <b>-ity</b> ends in <b>-idade</b> in Portuguese.
+          </div>
           {groups.map(({ r, words }) => (
             <details key={r.id} className="card">
               <summary><b>{r.title}</b> <span className="muted">({words.length} words)</span></summary>
               <p>{r.note}</p>
+              <p><b>Why?</b> {r.why}</p>
+              <p style={{ background: '#fff4c9', padding: '.5rem', borderRadius: 8 }}><b>Remember it:</b> {r.kid}</p>
+              {r.say && <p><b>Say it:</b> {r.say}</p>}
               <ul className="list">
                 {words.map(w => (
                   <li key={w.pt}>
