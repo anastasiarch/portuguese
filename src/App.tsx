@@ -6,12 +6,14 @@ import Verbs from './pages/Verbs'
 import VerbPage from './pages/VerbPage'
 import Flashcards from './pages/Flashcards'
 import Drill from './pages/Drill'
+import Phrases from './pages/Phrases'
 import './index.css'
 
 const links: [string, string][] = [
   ['/', 'Home'],
   ['/cognates', 'Cognates'],
   ['/reading', 'Reading'],
+  ['/phrases', 'Phrases'],
   ['/verbs', 'Verbs'],
   ['/cards', 'Flashcards'],
   ['/drill', 'Drill'],
@@ -32,6 +34,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/cognates" element={<Rules />} />
           <Route path="/reading" element={<Reading />} />
+          <Route path="/phrases" element={<Phrases />} />
           <Route path="/verbs" element={<Verbs />} />
           <Route path="/verbs/:inf" element={<VerbPage />} />
           <Route path="/cards" element={<Flashcards />} />

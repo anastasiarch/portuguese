@@ -3,6 +3,7 @@ import examplesData from '../data/examples.json'
 import cognatesData from '../data/cognates.json'
 import rulesData from '../data/cognateRules.json'
 import falseData from '../data/falseFriends.json'
+import phrasesData from '../data/phrases.json'
 
 export interface Verb { pt: string; en: string; group: string }
 export interface Cognate { en: string; pt: string; rule: string; gender?: string; pos?: string }
@@ -13,6 +14,8 @@ export const EXAMPLES = examplesData as Record<string, (string | null)[]>
 export const COGNATES = cognatesData as Cognate[]
 export const RULES = rulesData as Rule[]
 export const FALSE_FRIENDS = falseData as { pt: string; looksLike: string; means: string; correct: string }[]
+
+export const PHRASES = phrasesData as { cat: string; pt: string; en: string; verb: string }[]
 
 export const byInf = new Map(VERBS.map(v => [v.pt, v]))
 

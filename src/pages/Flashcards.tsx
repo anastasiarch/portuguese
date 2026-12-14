@@ -1,18 +1,22 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { byInf, EXAMPLES, hintFor, LEARN_ORDER } from '../lib/verbs'
+import { byInf, EXAMPLES, hintFor, LEARN_ORDER, PHRASES } from '../lib/verbs'
 import { conjugate, PERSONS, TENSES, TENSE_LABEL, type Tense } from '../lib/conjugate'
 import { loadCards, review, saveCards, type Card } from '../lib/srs'
 import { speak } from '../lib/tts'
 import { recordActivity } from '../lib/stats'
 
-type Mode = 'meaning' | Tense
+type Mode = 'meaning' | 'phrase' | Tense
 const NEW_PER_SESSION = 10
 
 function buildQueue(mode: Mode, cards: Record<string, Card>): string[] {
   const now = Date.now()
   const due = Object.keys(cards).filter(id => id.split('|')[1] === mode && cards[id].due <= now)
   const fresh: string[] = []
+  if (mode === 'phrase') {
+    PHRASES.forEach((_, i) => { if (!cards[`${i}|phrase|0`]) fresh.push(`${i}|phrase|0`) })
+    return [...due, ...fresh.slice(0, NEW_PER_SESSION)]
+  }
   for (const v of LEARN_ORDER) {
     if (fresh.length >= NEW_PER_SESSION) break
     if (mode === 'meaning') {
@@ -48,7 +52,8 @@ export default function Flashcards() {
 
   const id = queue[0]
   const [inf, , pStr] = id ? id.split('|') : ['', '', '0']
-  const v = byInf.get(inf)
+  const ph = mode === 'phrase' ? PHRASES[Number(inf)] : undefined
+  const v = mode === 'phrase' ? undefined : byInf.get(inf)
   const p = Number(pStr)
 
   return (
@@ -56,14 +61,22 @@ export default function Flashcards() {
       <h1>Flashcards</h1>
       <select value={mode} onChange={e => changeMode(e.target.value as Mode)}>
         <option value="meaning">Meaning (verb → English)</option>
+        <option value="phrase">Phrases (English → Portuguese)</option>
         {TENSES.map(t => <option key={t} value={t}>{TENSE_LABEL[t]}</option>)}
       </select>
       <span className="muted"> {queue.length} left</span>
-      {!v ? (
+      {!v && !ph ? (
         <div className="card">Done for now. Come back later for more reviews.</div>
       ) : (
         <div className="card">
-          {mode === 'meaning' ? (
+          {ph ? (
+            <>
+              <div className="big">{ph.en}</div>
+              {flipped && (
+                <p className="big">{ph.pt} <button className="sm" onClick={() => speak(ph.pt)}>▶</button></p>
+              )}
+            </>
+          ) : !v || mode === 'phrase' ? null : mode === 'meaning' ? (
             <>
               <div className="big">{inf} <button className="sm" onClick={() => speak(inf)}>▶</button></div>
               {flipped && (
